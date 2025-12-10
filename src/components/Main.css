@@ -1,0 +1,7 @@
+body{
+    background-color: #D7D7D7;
+}
+.clip-diagonal {
+    -webkit-clip-path: polygon(0 0, 60% 0, 40% 100%, 0 100%);
+            clip-path: polygon(0 0, 60% 0, 40% 100%, 0 100%);
+  }

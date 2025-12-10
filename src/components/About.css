@@ -1,0 +1,14 @@
+
+.mainAbout{
+    border: 5px solid black;
+    font-weight: bold;
+    font-size: 20px;
+    position: relative;
+    margin: 20px;
+    padding: 20px;
+    background-color: #d7d7d7;
+    width: 230px;
+    text-align: center;
+    left: 500px;
+    top: 140px;
+}
